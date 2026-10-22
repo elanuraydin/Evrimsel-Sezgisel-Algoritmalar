@@ -1,0 +1,6 @@
+En iyi mesafe: 2801.0 km
+En iyi rota:
+Antalya -> Denizli -> İzmir -> Manisa -> Aydın -> Muğla -> Burdur -> Isparta -> Afyonkarahisar -> Eskişehir -> Ankara -> Nevşehir -> Mersin -> Adana -> Konya -> Antalya
+Ortalama mesafe: 2890.4 km
+En kötü mesafe: 3213.0 km
+Standart sapma: 84.1 km
