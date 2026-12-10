@@ -1,0 +1,121 @@
+﻿Ayar,Tohum,Mesafe_km,Terk_Edilen_Kaynak
+limit 20 (az),1000,8592.0,508
+limit 20 (az),1001,8742.0,502
+limit 20 (az),1002,8700.0,498
+limit 20 (az),1003,9159.0,512
+limit 20 (az),1004,8537.0,498
+limit 20 (az),1005,9106.0,501
+limit 20 (az),1006,9099.0,503
+limit 20 (az),1007,9115.0,501
+limit 20 (az),1008,8976.0,484
+limit 20 (az),1009,9027.0,489
+limit 20 (az),1010,8898.0,504
+limit 20 (az),1011,9169.0,506
+limit 20 (az),1012,9291.0,507
+limit 20 (az),1013,9212.0,498
+limit 20 (az),1014,8583.0,496
+limit 20 (az),1015,9034.0,487
+limit 20 (az),1016,8975.0,498
+limit 20 (az),1017,8775.0,500
+limit 20 (az),1018,9111.0,496
+limit 20 (az),1019,8712.0,501
+limit 20 (az),1020,8811.0,504
+limit 20 (az),1021,8891.0,496
+limit 20 (az),1022,9439.0,506
+limit 20 (az),1023,9241.0,498
+limit 20 (az),1024,8519.0,497
+limit 20 (az),1025,9274.0,483
+limit 20 (az),1026,9318.0,500
+limit 20 (az),1027,8729.0,501
+limit 20 (az),1028,8744.0,487
+limit 20 (az),1029,9477.0,512
+"limit 800 (SN x il, önerilen)",1000,7557.0,30
+"limit 800 (SN x il, önerilen)",1001,7552.0,28
+"limit 800 (SN x il, önerilen)",1002,7642.0,24
+"limit 800 (SN x il, önerilen)",1003,7573.0,29
+"limit 800 (SN x il, önerilen)",1004,7569.0,29
+"limit 800 (SN x il, önerilen)",1005,7638.0,24
+"limit 800 (SN x il, önerilen)",1006,7434.0,27
+"limit 800 (SN x il, önerilen)",1007,7608.0,26
+"limit 800 (SN x il, önerilen)",1008,7824.0,27
+"limit 800 (SN x il, önerilen)",1009,7602.0,26
+"limit 800 (SN x il, önerilen)",1010,7485.0,27
+"limit 800 (SN x il, önerilen)",1011,7506.0,20
+"limit 800 (SN x il, önerilen)",1012,7690.0,26
+"limit 800 (SN x il, önerilen)",1013,7775.0,27
+"limit 800 (SN x il, önerilen)",1014,7618.0,28
+"limit 800 (SN x il, önerilen)",1015,7584.0,22
+"limit 800 (SN x il, önerilen)",1016,7735.0,25
+"limit 800 (SN x il, önerilen)",1017,7869.0,25
+"limit 800 (SN x il, önerilen)",1018,7576.0,26
+"limit 800 (SN x il, önerilen)",1019,7892.0,25
+"limit 800 (SN x il, önerilen)",1020,7602.0,26
+"limit 800 (SN x il, önerilen)",1021,7699.0,25
+"limit 800 (SN x il, önerilen)",1022,7755.0,25
+"limit 800 (SN x il, önerilen)",1023,7656.0,25
+"limit 800 (SN x il, önerilen)",1024,7661.0,24
+"limit 800 (SN x il, önerilen)",1025,7882.0,26
+"limit 800 (SN x il, önerilen)",1026,7621.0,31
+"limit 800 (SN x il, önerilen)",1027,7811.0,29
+"limit 800 (SN x il, önerilen)",1028,7776.0,24
+"limit 800 (SN x il, önerilen)",1029,7649.0,26
+limit 1000 (çok),1000,7637.0,20
+limit 1000 (çok),1001,7639.0,22
+limit 1000 (çok),1002,7783.0,20
+limit 1000 (çok),1003,7573.0,20
+limit 1000 (çok),1004,7569.0,23
+limit 1000 (çok),1005,7504.0,22
+limit 1000 (çok),1006,7434.0,21
+limit 1000 (çok),1007,7678.0,21
+limit 1000 (çok),1008,7679.0,19
+limit 1000 (çok),1009,7655.0,24
+limit 1000 (çok),1010,7485.0,22
+limit 1000 (çok),1011,7583.0,22
+limit 1000 (çok),1012,7659.0,22
+limit 1000 (çok),1013,7724.0,20
+limit 1000 (çok),1014,7633.0,22
+limit 1000 (çok),1015,7522.0,23
+limit 1000 (çok),1016,7963.0,23
+limit 1000 (çok),1017,7730.0,20
+limit 1000 (çok),1018,7601.0,24
+limit 1000 (çok),1019,7560.0,17
+limit 1000 (çok),1020,7789.0,20
+limit 1000 (çok),1021,7743.0,22
+limit 1000 (çok),1022,7695.0,19
+limit 1000 (çok),1023,7781.0,20
+limit 1000 (çok),1024,7774.0,22
+limit 1000 (çok),1025,7577.0,23
+limit 1000 (çok),1026,7548.0,22
+limit 1000 (çok),1027,7657.0,21
+limit 1000 (çok),1028,7746.0,22
+limit 1000 (çok),1029,7627.0,21
+kaşif yok,1000,7539.0,0
+kaşif yok,1001,7503.0,0
+kaşif yok,1002,7637.0,0
+kaşif yok,1003,7573.0,0
+kaşif yok,1004,7569.0,0
+kaşif yok,1005,7692.0,0
+kaşif yok,1006,7434.0,0
+kaşif yok,1007,7608.0,0
+kaşif yok,1008,7754.0,0
+kaşif yok,1009,7547.0,0
+kaşif yok,1010,7450.0,0
+kaşif yok,1011,7707.0,0
+kaşif yok,1012,7659.0,0
+kaşif yok,1013,7731.0,0
+kaşif yok,1014,7618.0,0
+kaşif yok,1015,7522.0,0
+kaşif yok,1016,8158.0,0
+kaşif yok,1017,7814.0,0
+kaşif yok,1018,7619.0,0
+kaşif yok,1019,7904.0,0
+kaşif yok,1020,7711.0,0
+kaşif yok,1021,7764.0,0
+kaşif yok,1022,7695.0,0
+kaşif yok,1023,7422.0,0
+kaşif yok,1024,7812.0,0
+kaşif yok,1025,7577.0,0
+kaşif yok,1026,7621.0,0
+kaşif yok,1027,7813.0,0
+kaşif yok,1028,7776.0,0
+kaşif yok,1029,7512.0,0

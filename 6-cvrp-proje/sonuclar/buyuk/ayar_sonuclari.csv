@@ -1,0 +1,49 @@
+﻿Yontem,Ayar,Ayar_Oncesi,Ortalama_km,Std,En_Iyi_km,En_Kotu_km,Secilen
+Tabu Arama,"tabu süresi 8, komşu 30",evet,7930.4,97.3,7773.0,8072.0,hayır
+Tabu Arama,"tabu süresi 15, komşu 30",hayır,7935.4,118.9,7719.0,8058.0,hayır
+Tabu Arama,"tabu süresi 8, komşu 60",hayır,7703.9,180.8,7434.0,7973.0,evet
+Tabu Arama,"tabu süresi 5, komşu 15",hayır,8530.9,137.8,8305.0,8720.0,hayır
+Tavlama Benzetimi,T0 1000,evet,7566.5,171.5,7387.0,7856.0,hayır
+Tavlama Benzetimi,T0 100,hayır,7520.4,110.1,7409.0,7742.0,evet
+Tavlama Benzetimi,T0 300,hayır,7591.6,251.2,7366.0,8113.0,hayır
+Tavlama Benzetimi,T0 3000,hayır,7542.2,143.6,7384.0,7810.0,hayır
+Genetik Algoritma,"popülasyon 100, mutasyon 0.2",evet,9446.2,766.2,8213.0,10192.0,hayır
+Genetik Algoritma,"popülasyon 50, mutasyon 0.2",hayır,9288.8,587.4,8345.0,9937.0,hayır
+Genetik Algoritma,"popülasyon 100, mutasyon 0.5",hayır,9831.0,722.6,8939.0,11272.0,hayır
+Genetik Algoritma,"popülasyon 50, mutasyon 0.5",hayır,9203.0,672.3,7806.0,10079.0,evet
+Memetik GA,"yerel arama olasılığı 0.1, deneme 20",evet,8544.1,524.3,7908.0,9216.0,hayır
+Memetik GA,"yerel arama olasılığı 0.05, deneme 20",hayır,8229.9,625.8,7610.0,9338.0,hayır
+Memetik GA,"yerel arama olasılığı 0.03, deneme 20",hayır,8334.8,250.0,7842.0,8690.0,hayır
+Memetik GA,"yerel arama olasılığı 0.05, deneme 50",hayır,8060.0,301.8,7554.0,8603.0,evet
+Karınca Kolonisi (AS),"rho 0.5, beta 2.0",evet,7594.4,53.0,7520.0,7659.0,evet
+Karınca Kolonisi (AS),"rho 0.1, beta 2.0",hayır,7621.9,80.4,7439.0,7709.0,hayır
+Karınca Kolonisi (AS),"rho 0.5, beta 5.0",hayır,7714.8,46.8,7605.0,7767.0,hayır
+Karınca Kolonisi (AS),"rho 0.1, beta 5.0",hayır,7728.6,63.3,7655.0,7831.0,hayır
+Karınca Kolonisi (MMAS),"rho 0.02, beta 2.0",evet,7509.9,60.1,7421.0,7626.0,hayır
+Karınca Kolonisi (MMAS),"rho 0.1, beta 2.0",hayır,7382.4,14.1,7376.0,7421.0,evet
+Karınca Kolonisi (MMAS),"rho 0.02, beta 5.0",hayır,7650.1,54.9,7587.0,7730.0,hayır
+Karınca Kolonisi (MMAS),"rho 0.1, beta 5.0",hayır,7675.0,70.2,7566.0,7777.0,hayır
+PSO,"dengeli: w 0.729, c1 = c2 = 1.494",evet,12305.6,705.7,10994.0,13487.0,hayır
+PSO,"azalan w: 0.9 -> 0.4, c1 = c2 = 2",hayır,10584.0,1072.8,9371.0,12816.0,hayır
+PSO,"inatçı: w 0.729, c1 2.5, c2 0.5",hayır,10192.4,678.8,9228.0,10971.0,evet
+PSO,"taklitçi: w 0.729, c1 0.5, c2 2.5",hayır,12550.7,933.2,11274.0,13690.0,hayır
+PSO + Yerel Arama,"dengeli: w 0.729, c1 = c2 = 1.494",evet,8304.1,502.9,7732.0,9244.0,hayır
+PSO + Yerel Arama,"azalan w: 0.9 -> 0.4, c1 = c2 = 2",hayır,8375.7,327.4,7744.0,8846.0,hayır
+PSO + Yerel Arama,"inatçı: w 0.729, c1 2.5, c2 0.5",hayır,8878.6,315.0,8454.0,9474.0,hayır
+PSO + Yerel Arama,"taklitçi: w 0.729, c1 0.5, c2 2.5",hayır,8297.9,294.9,7850.0,8652.0,evet
+Diferansiyel Gelişim,"F 0.5, CR 0.9",evet,10082.3,793.3,9044.0,11326.0,evet
+Diferansiyel Gelişim,"F 0.5, CR 0.1",hayır,11089.3,321.3,10460.0,11510.0,hayır
+Diferansiyel Gelişim,"F 0.9, CR 0.9",hayır,10821.8,667.4,10181.0,12311.0,hayır
+Diferansiyel Gelişim,"F 0.2, CR 0.9",hayır,11061.7,855.8,10055.0,12590.0,hayır
+DE + Yerel Arama,"F 0.5, CR 0.9",evet,8176.9,121.6,8025.0,8341.0,hayır
+DE + Yerel Arama,"F 0.5, CR 0.1",hayır,8452.7,148.9,8267.0,8707.0,hayır
+DE + Yerel Arama,"F 0.9, CR 0.9",hayır,8205.3,289.4,7838.0,8813.0,hayır
+DE + Yerel Arama,"F 0.2, CR 0.9",hayır,8143.6,280.6,7635.0,8524.0,evet
+Yapay Bağışıklık,"beta 1.0, rho 3.0",evet,7824.4,157.8,7509.0,8036.0,hayır
+Yapay Bağışıklık,"beta 0.5, rho 3.0",hayır,7844.9,143.4,7567.0,8031.0,hayır
+Yapay Bağışıklık,"beta 1.0, rho 1.0",hayır,8740.3,445.3,8010.0,9302.0,hayır
+Yapay Bağışıklık,"beta 1.0, rho 5.0",hayır,7786.5,214.9,7519.0,8156.0,evet
+Yapay Arı Kolonisi,"kaynak 20, seçim orijinal",evet,7596.0,107.7,7450.0,7742.0,evet
+Yapay Arı Kolonisi,"kaynak 10, seçim orijinal",hayır,7701.7,134.2,7524.0,7923.0,hayır
+Yapay Arı Kolonisi,"kaynak 40, seçim orijinal",hayır,7691.9,128.0,7521.0,7872.0,hayır
+Yapay Arı Kolonisi,"kaynak 20, seçim sira",hayır,7742.1,115.1,7553.0,7956.0,hayır
